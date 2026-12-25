@@ -1,0 +1,25 @@
+name = "RangeLIS"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["DynLIS", "RangeLIS"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+autoImplicit = false
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+weak.linter.style.header = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0-rc3"
+
+# Persistent trees, the dynamic LIS of a whole array.
+[[lean_lib]]
+name = "DynLIS"
+
+# Range LIS: see README.md for where the theorems of the paper are.
+[[lean_lib]]
+name = "RangeLIS"
